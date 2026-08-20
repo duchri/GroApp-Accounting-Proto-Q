@@ -1,0 +1,83 @@
+{
+  "version": "v20",
+  "screen_count": 19,
+  "screens": {
+    "SCR-001": {
+      "name": "Akun CoA — Entry ke Jurnal Manual",
+      "file": "screens/SCR-001-akun-coa-entry-ke-jurnal-manual.html"
+    },
+    "SCR-002": {
+      "name": "Daftar Jurnal Manual",
+      "file": "screens/SCR-002-daftar-jurnal-manual.html"
+    },
+    "SCR-003": {
+      "name": "Tambah Jurnal Manual",
+      "file": "screens/SCR-003-tambah-jurnal-manual.html"
+    },
+    "SCR-004": {
+      "name": "Edit Draft Jurnal Manual",
+      "file": "screens/SCR-004-edit-draft-jurnal-manual.html"
+    },
+    "SCR-005": {
+      "name": "Detail Jurnal Manual — Draft",
+      "file": "screens/SCR-005-detail-jurnal-manual-draft.html"
+    },
+    "SCR-006": {
+      "name": "Detail Jurnal Manual — Terbit",
+      "file": "screens/SCR-006-detail-jurnal-manual-terbit.html"
+    },
+    "SCR-007": {
+      "name": "Detail Jurnal Manual — Void",
+      "file": "screens/SCR-007-detail-jurnal-manual-void.html"
+    },
+    "SCR-008": {
+      "name": "Laporan Jurnal Umum",
+      "file": "screens/SCR-008-laporan-jurnal-umum-v2.html"
+    },
+    "SCR-009": {
+      "name": "Daftar Mutasi Bank",
+      "file": "screens/SCR-009-daftar-mutasi-bank.html"
+    },
+    "SCR-010": {
+      "name": "Import Mutasi Bank",
+      "file": "screens/SCR-010-import-mutasi-bank.html"
+    },
+    "SCR-011": {
+      "name": "Workspace Rekonsiliasi",
+      "file": "screens/SCR-011-workspace-rekonsiliasi.html"
+    },
+    "SCR-012": {
+      "name": "Aktifitas Rekening — Impact Rekonsiliasi",
+      "file": "screens/SCR-012-activity-rekening-impact-rekonsiliasi.html"
+    },
+    "SCR-013": {
+      "name": "Riwayat Tutup Buku",
+      "file": "screens/SCR-013-riwayat-tutup-buku.html"
+    },
+    "SCR-014": {
+      "name": "Proses Tutup Buku",
+      "file": "screens/SCR-014-proses-tutup-buku.html"
+    },
+    "SCR-015": {
+      "name": "Processing Tutup Buku",
+      "file": "screens/SCR-015-processing-tutup-buku.html"
+    },
+    "SCR-016": {
+      "name": "Tutup Buku Berhasil",
+      "file": "screens/SCR-016-tutup-buku-berhasil.html"
+    },
+    "SCR-017": {
+      "name": "Tutup Buku Gagal",
+      "file": "screens/SCR-017-tutup-buku-gagal.html"
+    },
+    "SCR-018": {
+      "name": "Detail Riwayat Tutup Buku",
+      "file": "screens/SCR-018-detail-riwayat-tutup-buku.html"
+    },
+    "SCR-019": {
+      "name": "Daftar Rekening",
+      "file": "screens/SCR-019-daftar-rekening.html"
+    }
+  },
+  "source": "GroApp-Accounting-Prototype-Q-v20-single.html"
+}
